@@ -1,3 +1,4 @@
+import { describe, it, expect } from "@jest/globals";
 import { checkout } from "./legacy-cart";
 
 describe("Checkout System", () => {
