@@ -6,8 +6,8 @@
 **Objective:** Demystify LLMs so the team understands how they "think," avoiding hallucinations and writing optimal prompts.
 
 ### 📚 Introduction to LLMs & The Mechanics of Code Generation
-*   **AI Definitions:** Establishing an ubiquitous language across the team. 
-*   **Core Theory:** How LLMs work under the hood (Transformers, Attention Mechanism, Training Data paradigms). 
+*   **AI Definitions:** Establishing an ubiquitous language across the team.✅
+*   **Core Theory:** How LLMs work under the hood (Transformers, Attention Mechanism, Training Data paradigms).✅
 *   **Constraints:** Understanding Tokenization, Context Windows, and the root causes of Code Hallucination.✅
 *   **Live Demo -- Q&A**✅
 
