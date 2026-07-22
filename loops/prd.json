@@ -1,0 +1,24 @@
+{
+    "project": "Simple Ralph Demo",
+    "branchName": "ralph/demo",
+    "userStories": [
+      {
+        "id": "US-001",
+        "title": "Create a python script that prints hello world",
+        "acceptanceCriteria": [
+          "Create hello.py",
+          "Script must print 'Hello, Ralph!' when executed"
+        ],
+        "passes": false
+      },
+      {
+        "id": "US-002",
+        "title": "Add a timestamp function to hello.py",
+        "acceptanceCriteria": [
+          "Import the datetime module in hello.py",
+          "Print the current date and time along with the greeting"
+        ],
+        "passes": false
+      }
+    ]
+  }
